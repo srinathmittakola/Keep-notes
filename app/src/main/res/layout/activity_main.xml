@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+         />
+
+    <LinearLayout
+        android:id="@+id/navContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="12dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnNotes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notes"
+            android:textSize="16sp"
+            android:layout_margin="12dp"
+            android:textColor="@color/text_primary"
+            android:background="@drawable/search_bg"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="24dp"
+            android:backgroundTint="#e6e4e1"
+            android:elevation="5dp"
+            android:drawablePadding="6dp"
+            app:drawableLeftCompat="@drawable/add_note" />
+
+        <TextView
+            android:id="@+id/btnTodos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="To-Dos"
+            android:textSize="16sp"
+            android:layout_margin="12dp"
+            android:textColor="@color/text_primary"
+            android:background="@drawable/search_bg"
+            android:elevation="5dp"
+            android:drawablePadding="6dp"
+            app:drawableLeftCompat="@drawable/to_do_icon"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="24dp" />
+    </LinearLayout>
+
+</RelativeLayout>
